@@ -1,4 +1,8 @@
-# unified-nix-configuration
+# unified-nix-configuration (Archived)
+
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+> All active hosts, secrets, and Home Manager configurations have been migrated to **[deepwatrcreatur/nix-clan-homelab](https://github.com/deepwatrcreatur/nix-clan-homelab)**.
 
 Unified flake for NixOS, nix-darwin, and Home Manager configurations across the machines in this environment.
 
